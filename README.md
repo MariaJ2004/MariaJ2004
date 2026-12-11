@@ -6,11 +6,11 @@ majo@kali:~$ whoami
 
 # María José Clavijo Rodríguez
 
-**Ciberseguridad · Hacking ético · Redes · IoT**
+**Estudiante de ingeniería electrónica en transición a ciberseguridad · CompTIA Security+**
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-mariaj2004.github.io-25f08a?style=for-the-badge&logo=googlechrome&logoColor=04070a)](https://mariaj2004.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mar%C3%ADa_Jos%C3%A9_Clavijo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-jos%C3%A9-clavijo-rodriguez)
-[![GitHub](https://img.shields.io/badge/GitHub-MariaJ2004-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MariaJ2004)
+[![Email](https://img.shields.io/badge/Email-clavijorodriguezmariajose962%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:clavijorodriguezmariajose962@gmail.com)
 
 </div>
 
@@ -18,27 +18,40 @@ majo@kali:~$ whoami
 
 ## 🛡️ Sobre mí
 
-Soy **María José Clavijo Rodríguez**, enfocada en **ciberseguridad ofensiva y defensiva**.
-Trabajo en laboratorios controlados donde practico **pentesting**, **análisis de tráfico**,
-**explotación de vulnerabilidades**, **análisis de malware** y **configuración de firewalls**.
+Estudiante de **ingeniería electrónica** en transición a **ciberseguridad**, con certificación
+**CompTIA Security+**. Me enfoco en **análisis de redes**, **análisis de malware** y
+**fundamentos de seguridad ofensiva** en laboratorios controlados.
 
-Mi diferencial es la base técnica: vengo del **hardware y el IoT**, así que entiendo los
-sistemas desde el sensor hasta el servidor. Eso me permite analizar dispositivos embebidos,
-redes industriales y aplicaciones web con la misma mirada: *¿dónde está la superficie de
-exposición y cómo se protege?*
+Me interesa entender cómo funcionan los sistemas por dentro y por qué fallan. Practico
+**reconocimiento y enumeración**, **explotación básica con Metasploit** en Hack The Box,
+**análisis de malware** en ANY.RUN y **configuración de firewalls** en Windows y Linux.
 
-Documento cada práctica con evidencias, comandos y conclusiones. Si no está escrito, no
-sirve como evidencia.
+Vengo de la electrónica: programo microcontroladores, integro sensores y monto redes. Eso me
+sirve para analizar sistemas embebidos e IoT, donde hardware y software se juntan. En
+[HydroSys](https://github.com/MariaJ2004/hydrosys), por ejemplo, un ESP32 envía datos a la
+nube: es justo el tipo de flujo que se puede auditar.
+
+Cada práctica queda documentada con comandos, evidencias y conclusiones.
 
 ```bash
 majo@kali:~$ cat enfoque.txt
-[ ok ] Pentesting web y de red
+[ ok ] Reconocimiento y enumeración de activos
 [ ok ] Análisis de tráfico (Nmap, Wireshark)
-[ ok ] Explotación con Metasploit · Hack The Box
+[ ok ] Fundamentos de pentesting (Metasploit, Hack The Box)
 [ ok ] Análisis de malware (ANY.RUN)
 [ ok ] Hardening y firewalls (UFW, Windows Defender)
 [ ok ] Automatización de reconocimiento (Python, Bash)
 ```
+
+---
+
+## 🎖️ Certificaciones
+
+| Certificación | Estado | Enfoque |
+| :--- | :--- | :--- |
+| **CompTIA Security+** | ✅ Obtenida | Fundamentos de seguridad, criptografía, riesgos, identidad y respuesta a incidentes |
+| Blue team / redes | 🔄 En camino | Análisis defensivo y monitoreo |
+| Pentesting | 🔄 En camino | Seguridad ofensiva aplicada |
 
 ---
 
@@ -72,17 +85,17 @@ Herramientas propias para la fase de *reconnaissance* de una auditoría:
 - **PortScope** — escaneo de puertos TCP concurrente con detección de servicio y *banner grabbing*.
 - **ReconSuite** — encadena `subfinder → dnsx → nmap` para mapear subdominios y puertos.
 
-`Python` `Bash` `Nmap` `pentesting`
+`Python` `Bash` `Nmap` `recon`
 
 ---
 
-### 🧪 [Laboratorios de ciberseguridad](https://github.com/MariaJ2004/Ciberseguridad-Laboratorios-y-practias)
+### 🧪 [Laboratorios de ciberseguridad](https://github.com/MariaJ2004/laboratorios-ciberseguridad)
 Prácticas documentadas en entornos educativos y controlados:
 
 | Laboratorio | Técnica |
 | :--- | :--- |
-| **Hack The Box · Meow** | Enumeración y explotación de servicios |
-| **vsftpd 2.3.4** | Explotación con Metasploit Framework |
+| **Hack The Box · Meow** | Reconocimiento y acceso inicial documentado |
+| **vsftpd 2.3.4** | Explotación básica con Metasploit Framework |
 | **ANY.RUN** | Análisis de malware y comportamiento |
 | **Firewall** | Configuración en Ubuntu Server y Windows 10 |
 
@@ -90,7 +103,7 @@ Prácticas documentadas en entornos educativos y controlados:
 
 ---
 
-### 💧 [Hydrosys · Monitoreo de agua de riego](https://github.com/MariaJ2004/Sistema-de-monitoreo-de-par-metros-fisicoqu-micos-del-agua-de-riego-en-cultivos.)
+### 💧 [HydroSys · Monitoreo de agua de riego](https://github.com/MariaJ2004/hydrosys)
 Sistema IoT que mide **TDS, turbidez y temperatura** del agua. Firmware en C/C++ sobre
 **Arduino + ESP32**, LCD, MicroSD, RTC y envío a ThingSpeak, con interfaz de análisis en MATLAB.
 Proyecto apoyado por el laboratorio de aguas de la **UPTC**.
@@ -136,13 +149,13 @@ dinámico del sistema en **Python**.
 majo@kali:~$ ./contactar.sh
 ```
 
+- 📧 Email: **[clavijorodriguezmariajose962@gmail.com](mailto:clavijorodriguezmariajose962@gmail.com)**
 - 🌐 Portafolio: **[mariaj2004.github.io](https://mariaj2004.github.io)**
 - 💼 LinkedIn: **[María José Clavijo Rodríguez](https://www.linkedin.com/in/maria-jos%C3%A9-clavijo-rodriguez)**
-- 🐙 GitHub: **[@MariaJ2004](https://github.com/MariaJ2004)**
 
 <div align="center">
 
-*Abierta a oportunidades en ciberseguridad, SOC, pentesting, análisis de redes e IoT.*
+*Abierta a oportunidades en SOC y análisis de redes, y también en pentesting junior y proyectos de IoT.*
 
 **⚖️ Todo el contenido ofensivo fue realizado en entornos propios o con autorización.**
 
