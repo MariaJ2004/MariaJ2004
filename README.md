@@ -71,7 +71,7 @@ majo@kali:~$ cat enfoque.txt
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Raspberry Pi 4](https://img.shields.io/badge/Raspberry_Pi_4-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
 
 </div>
 
@@ -127,7 +127,7 @@ dinámico del sistema en **Python**.
 | :--- | :--- | :--- |
 | [API de tareas](https://github.com/MariaJ2004/Api-de-tareas) | API REST CRUD con documentación automática y Docker | `FastAPI` `Docker` |
 | [Mini proyectos de seguridad web](https://github.com/MariaJ2004/Mini-proyectos-seguridad-web-python) | Analizador de cabeceras, verificador de URLs y crawler | `Python` |
-| [Control de vacunación](https://github.com/MariaJ2004/C4-G26-Grupo-Verde) | API REST con Spring Boot, JPA y MySQL | `Java` `Spring Boot` |
+| [Control de vacunación](https://github.com/MariaJ2004/C4-G26-Grupo-Verde) | API REST con Spring Boot y JPA | |
 | [Turtle Crossing](https://github.com/MariaJ2004/Turtle-Crossing-Game) | Juego arcade con POO y dificultad progresiva | `Python` |
 | [Snake Game](https://github.com/MariaJ2004/snake-game-python) | Clásico de la serpiente con POO y puntuación | `Python` |
 
