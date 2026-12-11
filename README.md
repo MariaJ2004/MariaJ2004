@@ -132,17 +132,6 @@ dinámico del sistema en **Python**.
 
 ---
 
-## 📊 Estadísticas
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=MariaJ2004&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=00000000&locale=es&icon_color=25f08a" alt="Estadísticas de GitHub" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MariaJ2004&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=00000000&locale=es" alt="Lenguajes más usados" />
-
-</div>
-
----
-
 ## 📬 Contacto
 
 ```bash
